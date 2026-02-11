@@ -1,0 +1,6 @@
+"internal_reference": "GreenStreetSign"
+Color and 1 or 2 Sided: "attribute_uuid": "bf916c0a-d60b-4e3f-8ab3-738ecebda142"
+Personalization: "attribute_uuid": "f8404097-57fe-437f-9dfa-b9c11119a103"
+Select Size and Hole Placement: "attribute_uuid": "224531cd-d6e0-4637-90e5-2820748619e4"
+Prompt: "batch_uuid": "21b21957-d2d0-461b-9661-25b02ab401c9"
+
